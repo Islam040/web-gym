@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тренеры - Lifestyle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Lifestyle</div>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="trainers.html" class="active">Тренеры</a>
+      <a href="services.html">Услуги</a>
+      <a href="prices.html">Цены</a>
+      <a href="contactst.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="trainers-page">
+    <h2>Тренеры</h2>
+
+    <div class="trainers-layout">
+      <!-- Список тренеров -->
+      <aside class="trainer-list">
+        <button class="trainer-item active" data-trainer="trainer1">
+          <img src="life2.jpg" alt="Альберт Латыпов">
+          <span>Альберт Латыпов</span>
+        </button>
+        <button class="trainer-item" data-trainer="trainer2">
+          <img src="life3.jpg" alt="Бауржан Тулебергенов">
+          <span>Бауржан Тулебергенов</span>
+        </button>
+        <button class="trainer-item" data-trainer="trainer3">
+          <img src="life4.jpg" alt="Темирлан Филь">
+          <span>Темирлан Филь</span>
+        </button>
+        <button class="trainer-item" data-trainer="trainer4">
+          <img src="life5.jpg" alt="Эдуард Конакбаев">
+          <span>Эдуард Конакбаев</span>
+        </button>
+      </aside>
+
+      <!-- Информация о тренерах -->
+      <section class="trainer-details">
+        <div id="trainer1" class="trainer-detail active">
+          <img src="life2.jpg" alt="Альберт Латыпов">
+          <div class="trainer-info">
+            <h3>О тренере</h3>
+            <p>Тренер по плаванию и аквааэробике, инструктор тренажёрного зала.</p>
+            <h3>Опыт работы</h3>
+            <p>12 лет</p>
+            <h3>Образование</h3>
+            <p>Актюбинский педагогический колледж, спортивный факультет</p>
+            <h3>Достижения</h3>
+            <p>Многократный чемпион области по лёгкой атлетике, серебряный призёр по кроссфиту</p>
+          </div>
+        </div>
+
+        <div id="trainer2" class="trainer-detail">
+          <img src="life3.jpg" alt="Бауржан Тулебергенов">
+          <div class="trainer-info">
+            <h3>О тренере</h3>
+            <p>Тренер по фитнесу и силовым тренировкам.</p>
+            <h3>Опыт работы</h3>
+            <p>10 лет</p>
+            <h3>Образование</h3>
+            <p>Казахский национальный университет физической культуры</p>
+            <h3>Достижения</h3>
+            <p>Тренировал более 200 клиентов, автор фитнес-программ</p>
+          </div>
+        </div>
+
+        <div id="trainer3" class="trainer-detail">
+          <img src="life4.jpg" alt="Темирлан Филь">
+          <div class="trainer-info">
+            <h3>О тренере</h3>
+            <p>Специалист по кроссфиту и функциональному тренингу.</p>
+            <h3>Опыт работы</h3>
+            <p>8 лет</p>
+            <h3>Образование</h3>
+            <p>Актюбинский спортивный колледж</p>
+            <h3>Достижения</h3>
+            <p>Победитель региональных соревнований по кроссфиту</p>
+          </div>
+        </div>
+
+        <div id="trainer4" class="trainer-detail">
+          <img src="life5.jpg" alt="Эдуард Конакбаев">
+          <div class="trainer-info">
+            <h3>О тренере</h3>
+            <p>Тренер по боксу и единоборствам.</p>
+            <h3>Опыт работы</h3>
+            <p>15 лет</p>
+            <h3>Образование</h3>
+            <p>Казахский национальный университет спорта</p>
+            <h3>Достижения</h3>
+            <p>Многократный чемпион области, тренировал национальную сборную</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025. AIZA team (SE-2415)</p>
+  </footer>
+
+  <script>
+    const items = document.querySelectorAll('.trainer-item');
+    const details = document.querySelectorAll('.trainer-detail');
+
+    items.forEach(item => {
+      item.addEventListener('click', () => {
+        items.forEach(i => i.classList.remove('active'));
+        item.classList.add('active');
+
+        const target = item.getAttribute('data-trainer');
+        details.forEach(d => d.classList.remove('active'));
+        document.getElementById(target).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,495 @@
+/* ================== ОБЩИЕ СТИЛИ ================== */
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+  font-weight: 700;
+}
+
+h1, h2, h3, p, a, td, th, input, textarea, button, label {
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ================== ХЕДЕР ================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 20px;
+  color: #fff;
+}
+
+nav a {
+  color: #ccc;
+  margin: 0 10px;
+  font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+}
+
+/* ================== HERO ================== */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  gap: 50px;
+}
+
+.hero-img {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.hero-img img {
+  width: 420px; 
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.hero-img img:hover {
+  transform: scale(1.05);
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.hero-text p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #aaa;
+}
+
+.hero-text .btn {
+  font-size: 18px;
+  padding: 14px 26px;
+}
+
+/* ================== КНОПКИ ================== */
+.btn {
+  display: inline-block;
+  background: #fff;
+  color: #000;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f00;
+  color: #fff;
+}
+
+/* ================== СТРАНИЦА ТРЕНЕРОВ ================== */
+.trainers-page {
+  padding: 40px;
+}
+
+.trainers-page h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.trainers-layout {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* ===== Список тренеров ===== */
+.trainer-list {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.trainer-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #111;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.3s, color 0.3s;
+}
+
+.trainer-item img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.trainer-item span {
+  font-size: 14px;
+}
+
+.trainer-item:hover {
+  background: #222;
+}
+
+.trainer-item.active {
+  background: #fff;
+  color: #000;
+}
+
+/* ===== Информация о тренере ===== */
+.trainer-details {
+  flex: 1;
+}
+
+.trainer-detail {
+  display: none;
+  flex-direction: row;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.trainer-detail.active {
+  display: flex;
+}
+
+.trainer-detail img {
+  width: 150px;
+  border-radius: 12px;
+}
+
+.trainer-info {
+  flex: 1;
+}
+
+.trainer-info h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.trainer-info p {
+  margin-bottom: 10px;
+  color: #bbb;
+  font-weight: 500;
+}
+
+/* ================== УСЛУГИ ================== */
+.services {
+  padding: 25px;
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.programs {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 15px;
+}
+
+.card {
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  font-size: 14px;
+}
+
+.card img {
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 10px;
+}
+
+/* ===== Исправленные кнопки ===== */
+.card button {
+  padding: 12px 24px;   /* увеличенный padding */
+  font-size: 16px;      /* больший шрифт */
+  min-width: 120px;     /* минимальная ширина */
+  border: none;
+  border-radius: 6px;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.3s;
+  display: inline-block;
+  text-align: center;
+}
+
+.card button:hover {
+  background: #f00;
+  color: #fff;
+}
+
+/* ================== ЦЕНЫ ================== */
+
+.prices {
+  padding: 40px 60px;
+  text-align: center;
+}
+
+.prices h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.price-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* расстояние между карточками */
+  flex-wrap: wrap;
+}
+
+.price-card {
+  background: #111;
+  color: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 250px; /* фиксированная ширина карточки */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.price-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.price-card p {
+  font-size: 16px;
+  margin: 8px 0;
+  color: #bbb;
+}
+
+.price-card .price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin: 15px 0;
+}
+
+.price-card button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.price-card button:hover {
+  background: #f00;
+  color: #fff;
+}
+
+/* ================== КОНТАКТЫ ================== */
+.contacts {
+  padding: 40px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contacts h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.contacts-grid {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.contacts-info {
+  flex: 1;
+  min-width: 280px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.contacts-info p {
+  margin-bottom: 15px;
+}
+
+.contacts-form {
+  flex: 1;
+  min-width: 280px;
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.contacts-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.contacts-form input,
+.contacts-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  background: #222;
+  color: #fff;
+}
+
+.contacts-form textarea {
+  resize: vertical;
+}
+
+.contacts-form button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contacts-form button:hover {
+  background: #f00;
+  color: #fff;
+}
+
+/* ================== ГАЛЕРЕЯ 4x6 ================== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 25px 60px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 300px;
+  height: 440px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-item span {
+  display: block;
+  margin-top: 5px;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ================== ВИДЖЕТЫ ================== */
+.widgets {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* расстояние между рядами */
+  padding: 40px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.widget-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* расстояние между виджетами в ряду */
+  flex-wrap: wrap;
+}
+
+.widget {
+  background: #111;
+  color: #fff;
+  padding: 30px 20px; /* увеличили размер */
+  border-radius: 12px;
+  text-align: center;
+  font-size: 16px; /* чуть больше текста */
+  flex: 1 1 250px; /* гибкий размер, минимальная ширина 250px */
+  max-width: 350px;
+  box-shadow: 0 0 15px rgba(255,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.widget:hover {
+  transform: translateY(-7px);
+}
+
+/* ================== ФУТЕР ================== */
+footer {
+  text-align: center;
+  background: #111;
+  padding: 10px;
+  margin-top: 15px;
+  font-size: 13px;
+}
